@@ -31,3 +31,10 @@ nav a {
 nav a:hover {
     color: darkred;
 }
+section{
+    border: 2px solid steelblue;
+    padding: 20px;
+    width: 600px;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
