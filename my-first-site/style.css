@@ -32,9 +32,26 @@ nav a:hover {
     color: darkred;
 }
 section{
+ 
     border: 2px solid steelblue;
     padding: 20px;
     width: 600px;
     margin: 30px auto;
     box-sizing: border-box;
+}
+.highlight {
+    background-color: lightgrey;
+}
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+.big-title {
+    color: darkgreen;
+    font-size: 36px;
+}
+.card:hover{
+    background-color: white;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
 }
