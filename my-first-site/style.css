@@ -65,6 +65,17 @@ nav a {
 img:hover{
     transform: scale(1.1);
 }
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.project-card{
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+}
+
 @media (max-width: 600px){
     nav{
         flex-direction: column;
@@ -75,5 +86,8 @@ img:hover{
     }
     .card {
         margin: 10px;
+    }
+    .card-container{
+        grid-template-columns: 1fr;
     }
 }
