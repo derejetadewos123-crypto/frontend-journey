@@ -12,3 +12,13 @@ console.log(button);
 button.addEventListener("click", function(){
     greeting.textContent = "You clicked the button!";     
 });
+let themeButton = document.querySelector("#theme-btn");
+themeButton.addEventListener("click", function(){
+    document.body.classList.toggle("dark");
+
+       if (document.body.classList.contains("dark")) {
+          themeButton.textContent = "Light mode";
+       } else {
+        themeButton.textContent = "Dark mode";
+       };
+    });

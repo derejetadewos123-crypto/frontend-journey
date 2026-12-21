@@ -75,7 +75,17 @@ img:hover{
     border-radius: 8px;
     padding: 20px;
 }
-
+body.dark {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+body.dark .card {
+    background-color: #2d2d2d;
+    border-color: #555;
+}
+body.dark header {
+    background-color: #111;
+}
 @media (max-width: 600px){
     nav{
         flex-direction: column;
