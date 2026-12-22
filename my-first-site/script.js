@@ -18,7 +18,14 @@ themeButton.addEventListener("click", function(){
 
        if (document.body.classList.contains("dark")) {
           themeButton.textContent = "Light mode";
+          localStorage.setItem("theme", "dark");
        } else {
         themeButton.textContent = "Dark mode";
+        localStorage.setItem("theme", "light");
        };
     });
+let savedTheme = localStorage.getItem("theme");
+if (savedTheme === "dark"){
+   document.body.classList.add("dark");
+   themeButton.textContent = "Light mode"
+}
