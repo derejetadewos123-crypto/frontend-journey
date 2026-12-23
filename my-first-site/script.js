@@ -29,3 +29,18 @@ if (savedTheme === "dark"){
    document.body.classList.add("dark");
    themeButton.textContent = "Light mode"
 }
+let nameInput = document.querySelector("#name-input");
+let helloButton = document.querySelector("#hello-btn");
+let helloMessage = document.querySelector("#hello-message");
+
+console.log(nameInput);
+console.log(helloButton);
+console.log(helloMessage);
+
+helloButton.addEventListener("click", function(){
+   let typedName = nameInput.value;
+   if (typedName === ""){
+      helloMessage.textContent = "Please type your name first.";
+   }  else {
+   helloMessage.textContent = "Hello," + typedName + "!";}
+});
