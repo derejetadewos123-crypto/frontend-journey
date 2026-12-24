@@ -44,3 +44,11 @@ helloButton.addEventListener("click", function(){
    }  else {
    helloMessage.textContent = "Hello," + typedName + "!";}
 });
+
+let skills = ["HTML", "CSS", "JavaScript", "Python", "C++", "Git"];
+let skillsList = document.querySelector("#skills-list");
+for (let skill of skills){
+   let item = document.createElement("li");
+   item.textContent = skill;
+   skillsList.appendChild(item);
+}
