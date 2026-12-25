@@ -52,3 +52,51 @@ for (let skill of skills){
    item.textContent = skill;
    skillsList.appendChild(item);
 }
+
+let projects = [{
+   title: "Choir Management Bot",
+   description: "A Telegram bot in Python for managing a choir.",
+   tools: "Python, Telegram Bot API",
+   status: "In progress"
+},
+{
+   title: "Personal Portfolio Website",
+   description: "Thiswebsite, built step by step while I learn.",
+   tools: "Pyhton, Telegram Bot API",
+   status: "In progress"
+},
+{
+   title: "Pyhton Practice Programs",
+   description: "Small programs from my daily Python lessons.",
+   tools: "Pyhton",
+   status: "In progress"
+}];
+console.log(projects);
+console.log(projects[0].title);
+console.log(projects.length);
+
+let projectGrid = document.querySelector("#project-grid");
+for (let project of projects) {
+   let card = document.createElement("div");
+   card.classList.add("project-card");
+
+   let title = document.createElement("h3");
+   title.textContent = project.title;
+  
+   let description = document.createElement("p");
+   description.textContent = project.description;
+
+   let tools = document.createElement("p");
+   tools.textContent = "Tools: " + project.tools;
+
+   let status = document.createElement("p");
+   status.textContent = "Status: " + project.status;
+
+   card.appendChild(title);
+   card.appendChild(description);
+   card.appendChild(tools);
+   card.appendChild(status);
+   projectGrid.appendChild(card);
+
+   
+}
